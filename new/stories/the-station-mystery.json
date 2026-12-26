@@ -1,0 +1,181 @@
+{
+ "youtube_title": "The Station Mystery",
+ "youtube_description": "An original stickman action story. A stranger appeared outside the station. Our hero noticed a shadow and ran down",
+ "voice_direction": "cinematic storyteller; clear, expressive, suspenseful; vary pace for tension and emotion",
+ "fact_check": [
+  "Check any real-world names, dates, locations, or claims before publishing."
+ ],
+ "scenes": [
+  {
+   "narration": "A stranger appeared outside the station.",
+   "background": "park",
+   "characters": [
+    {
+     "style": "channel",
+     "x": 0.48,
+     "ground": 0.93,
+     "size": 0.6,
+     "motion": "explain",
+     "view": "front",
+     "emotion": "surprised"
+    }
+   ],
+   "camera": {
+    "zoom": 1.0,
+    "zoom_end": 1.04,
+    "pan_x": -0.02,
+    "pan_end_x": 0.02,
+    "pan_y": 0.0,
+    "pan_end_y": 0.0
+   }
+  },
+  {
+   "narration": "Our hero noticed a shadow and ran down",
+   "background": "cave_camp",
+   "characters": [
+    {
+     "style": "channel",
+     "x": 0.24,
+     "ground": 0.93,
+     "size": 0.6,
+     "motion": "run",
+     "view": "right",
+     "emotion": "sly",
+     "move_to_x": 0.72
+    },
+    {
+     "style": "plain",
+     "x": 0.78,
+     "ground": 0.93,
+     "size": 0.48,
+     "motion": "run",
+     "view": "left",
+     "emotion": "worried"
+    }
+   ],
+   "camera": {
+    "zoom": 1.0,
+    "zoom_end": 1.04,
+    "pan_x": 0.02,
+    "pan_end_x": -0.02,
+    "pan_y": 0.0,
+    "pan_end_y": 0.0
+   }
+  },
+  {
+   "narration": "the empty corridor.",
+   "background": "park",
+   "characters": [
+    {
+     "style": "channel",
+     "x": 0.48,
+     "ground": 0.93,
+     "size": 0.6,
+     "motion": "explain",
+     "view": "front",
+     "emotion": "sly"
+    }
+   ],
+   "camera": {
+    "zoom": 1.0,
+    "zoom_end": 1.04,
+    "pan_x": -0.02,
+    "pan_end_x": 0.02,
+    "pan_y": 0.0,
+    "pan_end_y": 0.0
+   }
+  },
+  {
+   "narration": "He slipped around the corner and discovered a",
+   "background": "office",
+   "characters": [
+    {
+     "style": "channel",
+     "x": 0.48,
+     "ground": 0.93,
+     "size": 0.6,
+     "motion": "point_up",
+     "view": "front",
+     "emotion": "sly"
+    }
+   ],
+   "camera": {
+    "zoom": 1.02,
+    "zoom_end": 1.12,
+    "pan_x": 0.02,
+    "pan_end_x": -0.02,
+    "pan_y": 0.0,
+    "pan_end_y": 0.0
+   }
+  },
+  {
+   "narration": "locked door.",
+   "background": "park",
+   "characters": [
+    {
+     "style": "channel",
+     "x": 0.48,
+     "ground": 0.93,
+     "size": 0.6,
+     "motion": "explain",
+     "view": "front",
+     "emotion": "sly"
+    }
+   ],
+   "camera": {
+    "zoom": 1.0,
+    "zoom_end": 1.04,
+    "pan_x": -0.02,
+    "pan_end_x": 0.02,
+    "pan_y": 0.0,
+    "pan_end_y": 0.0
+   }
+  },
+  {
+   "narration": "He opened it and rescued the guard inside.",
+   "background": "bedroom",
+   "characters": [
+    {
+     "style": "channel",
+     "x": 0.48,
+     "ground": 0.93,
+     "size": 0.6,
+     "motion": "explain",
+     "view": "front",
+     "emotion": "sly"
+    }
+   ],
+   "camera": {
+    "zoom": 1.0,
+    "zoom_end": 1.04,
+    "pan_x": 0.02,
+    "pan_end_x": -0.02,
+    "pan_y": 0.0,
+    "pan_end_y": 0.0
+   }
+  },
+  {
+   "narration": "The mystery was finally solved.",
+   "background": "office",
+   "characters": [
+    {
+     "style": "channel",
+     "x": 0.48,
+     "ground": 0.93,
+     "size": 0.6,
+     "motion": "point_up",
+     "view": "front",
+     "emotion": "sly"
+    }
+   ],
+   "camera": {
+    "zoom": 1.02,
+    "zoom_end": 1.12,
+    "pan_x": -0.02,
+    "pan_end_x": 0.02,
+    "pan_y": 0.0,
+    "pan_end_y": 0.0
+   }
+  }
+ ]
+}

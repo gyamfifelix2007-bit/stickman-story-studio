@@ -1,0 +1,15 @@
+{
+  "ink": "#111111", "white": "#FFFFFF", "paper": "#FFFFFF", "grey_line": "#A8A8A8",
+  "sky": "#D2FDFF", "glass": "#E7FFFF", "ground": "#D4A971", "grass": "#FFF39C", "grass_line": "#C9A85A",
+  "hut": "#A07350", "hut_dark": "#614D3B", "hair": "#574436", "fur": "#8E6C43",
+  "stone": "#B1B3B0", "fire": "#FF9920", "red": "#F33040", "necklace": "#EC1D45",
+  "wall": "#FFFFDB", "wall_side": "#FFECBE", "floor": "#F5BB84",
+  "wood": "#B6794C", "wood_top": "#C18455", "wood_dark": "#8E5D38",
+  "brick": "#BD6B68", "yard": "#EAEAEA", "window_grey": "#C0CAD0",
+  "land": "#B6FFA6", "pin": "#FF374C",
+  "orange": "#FF6427", "shirt": "#FF7925", "couch": "#8D9FB0", "cushion": "#FFFA5C",
+  "green": "#4D8446", "blue": "#5B9BE0", "pink": "#FF5880",
+  "book_red": "#B66062", "book_green": "#7BA37A", "book_blue": "#7D849B", "book_tan": "#CAC187",
+  "suit": "#9A6F3E",
+  "cap_black": "#1C1C1E", "cap_shine": "#3A3A3C", "gold": "#FFB915", "bow_red": "#EE1C1C", "shade": "#E4E4E4"
+}
